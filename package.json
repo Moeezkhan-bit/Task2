@@ -1,0 +1,24 @@
+{
+  "name": "task2",
+  "version": "1.0.0",
+  "description": "isma mene Youtube NAvbar bnai hy.\r isma youtube logo use howa hy .\r ak input use howa hy.\r bki html code or css code use keya hy bss.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moeezkhan-bit/Task2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Moeezkhan-bit/Task2/issues"
+  },
+  "homepage": "https://github.com/Moeezkhan-bit/Task2#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.16",
+    "tailwindcss": "^4.1.16"
+  }
+}

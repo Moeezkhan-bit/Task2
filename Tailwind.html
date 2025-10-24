@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>(Tailwind CSS)</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="font-sans bg-black text-white">
+
+  <nav class="flex items-center justify-between bg-[#0f1111] border-b-2 border-gray-400 px-4 py-2">
+    
+    <div class="flex items-center">
+      <img src="image.png" alt="Logo" class="h-[70px] w-auto">
+    </div>
+
+    <div class="flex flex-1 max-w-md mx-5">
+      <input 
+        type="text" 
+        placeholder="Search" 
+        class="flex-1 text-sm px-3 py-2 border border-gray-400 border-r-0 rounded-l-full focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition duration-300"
+      >
+      <button class="px-3 py-2 bg-[#222] border border-gray-400 text-white rounded-r-full hover:bg-gray-700 transition">
+        <i class="fas fa-search"></i>
+      </button>
+      <button class="ml-3 p-2 bg-[#222] rounded-full hover:bg-gray-700 transition">
+        <i class="fas fa-microphone text-white"></i>
+      </button>
+    </div>
+
+    <div class="flex items-center space-x-5 text-2xl">
+      <span class="cursor-pointer hover:text-blue-500 transition"><i class="fa-solid fa-cloud-arrow-up"></i></span>
+      <span class="cursor-pointer hover:text-blue-500 transition"><i class="fa-solid fa-bell"></i></span>
+      <span class="cursor-pointer hover:text-blue-500 transition"><i class="fa-solid fa-user"></i></span>
+    </div>
+
+  </nav>
+
+</body>
+</html>
